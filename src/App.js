@@ -1,0 +1,26 @@
+import React from "react";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+} from "react-router-dom";
+
+import MovieList from "./pages/MovieList.js";
+import MovieDetail from "./pages/MovieDetail.js";
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<MovieList />} />
+
+        <Route
+          path="/movie/:id"
+          element={<MovieDetail />}
+        />
+      </Routes>
+    </BrowserRouter>
+  );
+}
+
+export default App;
